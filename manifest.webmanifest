@@ -1,0 +1,13 @@
+{
+  "name": "STRIKE FC · 巅峰足球",
+  "short_name": "巅峰足球",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1c2d",
+  "theme_color": "#0a1630",
+  "icons": [
+    { "src": "./touch-icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
